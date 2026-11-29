@@ -19,7 +19,7 @@ const Hero = () => {
     <section className="relative isolate flex min-h-[calc(100svh-96px)] items-center overflow-hidden bg-[#17251C] py-24 text-white md:min-h-[720px]">
       <video
         className="absolute inset-0 -z-20 h-full w-full object-cover"
-        src="/travel.mp4"
+        src="/export-import.mp4"
         autoPlay
         muted
         loop
