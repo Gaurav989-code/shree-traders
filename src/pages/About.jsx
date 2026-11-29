@@ -95,7 +95,7 @@ const About = () => {
             <div className="relative pb-5">
               <div className="h-[320px] overflow-hidden rounded-[1.75rem] bg-[#D9E1D3] shadow-[0_20px_55px_rgba(23,37,28,0.12)] sm:h-[380px] md:h-[440px] lg:h-[500px]">
                 <video
-                  src="/travel.mp4"
+                  src="/export-import.mp4"
                   autoPlay
                   muted
                   loop
