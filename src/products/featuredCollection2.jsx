@@ -16,7 +16,7 @@ const features = [
       "Farm related products",
       "Trading enquiries",
     ],
-    image: "/images/farm-produce.webp",
+    image: "/images/farm-produce.avif",
     imageAlt: "Fresh farm produce",
     fallbackVisuals: ["🥬", "🍊", "🌾"],
     imageBackground: "from-[#D7E9C6] via-[#E9F0D6] to-[#F7E4B6]",
@@ -36,7 +36,7 @@ const features = [
     description:
       "Explore simple guides on soil, watering, crop care, harvesting, and handling produce. Find a useful starting point for your next step.",
     highlights: ["Getting started", "Crop care", "Harvest and handling"],
-    image: "/images/farming-guide.webp",
+    image: "/images/farming-guide.jpg",
     imageAlt: "Farmer working with growing crops",
     fallbackVisuals: ["🌱", "💧", "🌿"],
     imageBackground: "from-[#D4EBD8] via-[#EAF4E4] to-[#DCEACB]",

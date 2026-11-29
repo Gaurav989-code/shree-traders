@@ -10,8 +10,8 @@ import {
 import ContactFAQ from "../components/ContactFAQ";
 import FromFarmToDelivery from "../components/sections/FromFarmToDelivery";
 
-const WHATSAPP_NUMBER = "919689839562";
-const PHONE_NUMBER = "+919689839562";
+const WHATSAPP_NUMBER = "918459296902";
+const PHONE_NUMBER = "+918459296902";
 
 const inputClass =
   "w-full rounded-xl border border-[#202820]/15 bg-white px-4 py-3 text-sm text-[#202820] outline-none transition-colors placeholder:text-[#9A9F98] focus:border-[#FF8B00] focus:ring-2 focus:ring-[#FF8B00]/15";
@@ -121,7 +121,9 @@ const Contact = () => {
                 <span className="block text-xs font-semibold uppercase tracking-wide text-[#697269]">
                   Call us
                 </span>
-                <span className="mt-1 block font-semibold">+91 9689839562</span>
+                <span className="mt-1 block font-semibold">
+                  +91 8459296902
+                </span>
               </span>
 
               <FiArrowUpRight className="text-lg text-[#697269] transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />

@@ -25,7 +25,7 @@ const Topbar = () => {
           href="tel:+919689839562"
           className="hidden justify-self-end text-sm font-medium transition-colors hover:text-white/75 md:inline"
         >
-          +91 9689839562
+          +91 8459296902
         </a>
       </div>
     </div>

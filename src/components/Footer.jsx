@@ -111,15 +111,15 @@ const Footer = () => {
 
             <div className="mt-4 space-y-4">
               <a
-                href="tel:+919689839562"
+                href="tel:+918459296902"
                 className="flex items-center gap-3 text-sm text-[#596159] transition-colors hover:text-[#B86608]"
               >
                 <FiPhone aria-hidden="true" className="shrink-0 text-lg" />
-                +91 9689839562
+                +91 8459296902
               </a>
 
               <a
-                href="https://wa.me/919689839562"
+                href="https://wa.me/918459296902"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-3 text-sm text-[#596159] transition-colors hover:text-[#B86608]"

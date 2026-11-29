@@ -161,8 +161,12 @@ const FarmingGuid = () => {
           </motion.div>
 
           <div className="hidden justify-self-end md:block" aria-hidden="true">
-            <div className="flex h-48 w-48 items-center justify-center rounded-full bg-[#E8EEDC] ring-[18px] ring-white/50 lg:h-56 lg:w-56">
-              <span className="text-8xl lg:text-9xl">🌱</span>
+            <div className="flex h-48 w-48 items-center justify-center overflow-hidden rounded-full bg-[#E8EEDC] ring-[18px] ring-white/50 lg:h-56 lg:w-56">
+              <img
+                src="/images/products/farming.webp"
+                alt=""
+                className="h-full w-full object-cover object-[35%_center]"
+              />
             </div>
           </div>
         </div>
