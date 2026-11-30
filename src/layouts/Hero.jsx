@@ -36,7 +36,7 @@ const Hero = () => {
           <motion.div {...fadeUp(0.1)}>
             <span className="inline-flex items-center gap-3 rounded-full border border-white/50 bg-black/20 px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] backdrop-blur-sm sm:text-sm">
               <span className="h-2 w-2 rounded-full bg-[#FF8B00]" />
-              Reaching 120+ countries
+              Reaching 27+ countries
             </span>
           </motion.div>
 
@@ -44,11 +44,11 @@ const Hero = () => {
             {...fadeUp(0.2)}
             className="mt-7 max-w-4xl text-5xl font-semibold leading-[1.05] tracking-tight drop-shadow-lg sm:text-6xl lg:text-7xl xl:text-8xl"
           >
-            India&apos;s Largest
+            Empowering
             <span className="mt-2 block text-[#FFAA42]">
-              Fruits &amp; Vegetables
+              India&apos;s Farmers
             </span>
-            Value Chain
+            From Harvest to Market
           </motion.h1>
 
           <motion.p

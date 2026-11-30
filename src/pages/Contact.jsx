@@ -6,12 +6,18 @@ import {
   FiMessageCircle,
   FiPhone,
   FiSend,
+  FiMail,
+  FiMapPin,
 } from "react-icons/fi";
 import ContactFAQ from "../components/ContactFAQ";
 import FromFarmToDelivery from "../components/sections/FromFarmToDelivery";
 
 const WHATSAPP_NUMBER = "918459296902";
 const PHONE_NUMBER = "+918459296902";
+const EMAIL = "info@shreeoverseastrade.com";
+
+const ADDRESS =
+  "Trade Centre, Sangamner, Kasara Dumala, Ahilyanagar - 422605, Maharashtra, India";
 
 const inputClass =
   "w-full rounded-xl border border-[#202820]/15 bg-white px-4 py-3 text-sm text-[#202820] outline-none transition-colors placeholder:text-[#9A9F98] focus:border-[#FF8B00] focus:ring-2 focus:ring-[#FF8B00]/15";
@@ -26,6 +32,7 @@ const Contact = () => {
     product: searchParams.get("product") || "",
     message: "",
   });
+
   const [phoneError, setPhoneError] = useState("");
 
   const handleChange = (event) => {
@@ -79,36 +86,41 @@ const Contact = () => {
             </span>
 
             <h1 className="mt-5 text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
-              Let&apos;s <span className="text-[#D87500]">talk.</span>
+              Let's <span className="text-[#D87500]">talk.</span>
             </h1>
+
+            {/* Owner Name */}
+            <h2 className="mt-3 text-2xl font-semibold tracking-tight text-[#202820] sm:text-3xl">
+              Mr. <span className="text-[#D87500]">Pratik Upadhye</span>
+            </h2>
 
             <p className="mt-5 max-w-2xl text-base leading-7 text-[#596159] sm:text-lg">
               Have a product enquiry or looking for something specific? Send us
-              your requirements and we&apos;ll continue the conversation on
-              WhatsApp.
+              your requirements and we'll continue the conversation on WhatsApp.
             </p>
           </motion.div>
         </div>
       </section>
 
       <section className="container mx-auto grid gap-8 px-[4vw] py-12 md:py-16 lg:grid-cols-[0.8fr_1.2fr] lg:gap-12">
-        {/* Contact details */}
+        {/* Contact Details */}
         <div>
           <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#C66C00]">
             Get in touch
           </span>
 
           <h2 className="mt-4 max-w-md text-3xl font-semibold leading-tight tracking-tight">
-            We&apos;re here to help with your enquiry.
+            We're here to help with your enquiry.
           </h2>
 
           <p className="mt-4 max-w-md text-sm leading-7 text-[#596159]">
             Contact us about fruits, vegetables, farm supplies, or other
-            products you&apos;re looking for. You can call us directly or send a
+            products you're looking for. You can call us directly or send a
             WhatsApp message.
           </p>
 
           <div className="mt-8 space-y-4">
+            {/* Phone */}
             <a
               href={`tel:${PHONE_NUMBER}`}
               className="group flex items-center gap-4 rounded-2xl border border-[#202820]/10 bg-white p-5 transition-all hover:border-[#FF8B00]/50 hover:shadow-md"
@@ -121,14 +133,13 @@ const Contact = () => {
                 <span className="block text-xs font-semibold uppercase tracking-wide text-[#697269]">
                   Call us
                 </span>
-                <span className="mt-1 block font-semibold">
-                  +91 8459296902
-                </span>
+                <span className="mt-1 block font-semibold">+91 8459296902</span>
               </span>
 
               <FiArrowUpRight className="text-lg text-[#697269] transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
             </a>
 
+            {/* WhatsApp */}
             <a
               href={`https://wa.me/${WHATSAPP_NUMBER}`}
               target="_blank"
@@ -150,15 +161,53 @@ const Contact = () => {
 
               <FiArrowUpRight className="text-lg text-[#697269] transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
             </a>
+
+            {/* Email */}
+            <a
+              href={`mailto:${EMAIL}`}
+              className="group flex items-center gap-4 rounded-2xl border border-[#202820]/10 bg-white p-5 transition-all hover:border-[#FF8B00]/50 hover:shadow-md"
+            >
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-orange-50 text-[#D87500]">
+                <FiMail className="text-xl" />
+              </span>
+
+              <span className="min-w-0 flex-1">
+                <span className="block text-xs font-semibold uppercase tracking-wide text-[#697269]">
+                  Email us
+                </span>
+                <span className="mt-1 block break-all text-sm font-semibold">
+                  {EMAIL}
+                </span>
+              </span>
+
+              <FiArrowUpRight className="text-lg text-[#697269] transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+            </a>
+
+            {/* Address */}
+            <div className="flex items-start gap-4 rounded-2xl border border-[#202820]/10 bg-white p-5 transition-all hover:border-[#FF8B00]/50 hover:shadow-md">
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-orange-50 text-[#D87500]">
+                <FiMapPin className="text-xl" />
+              </span>
+
+              <span className="min-w-0 flex-1">
+                <span className="block text-xs font-semibold uppercase tracking-wide text-[#697269]">
+                  Our location
+                </span>
+                <span className="mt-1 block text-sm font-semibold leading-6">
+                  {ADDRESS}
+                </span>
+              </span>
+            </div>
           </div>
         </div>
 
-        {/* Enquiry form */}
+        {/* Enquiry Form */}
         <div className="rounded-[1.75rem] border border-[#202820]/10 bg-white p-6 shadow-[0_18px_50px_rgba(23,37,28,0.06)] sm:p-8">
           <div className="mb-7">
             <h2 className="text-2xl font-semibold tracking-tight">
               Send an enquiry
             </h2>
+
             <p className="mt-2 text-sm leading-6 text-[#596159]">
               Fill in the details below. Your message will open in WhatsApp for
               you to review and send.
@@ -174,6 +223,7 @@ const Contact = () => {
                 >
                   Your name <span className="text-[#D87500]">*</span>
                 </label>
+
                 <input
                   id="contact-name"
                   name="name"
@@ -195,6 +245,7 @@ const Contact = () => {
                 >
                   Phone number <span className="text-[#D87500]">*</span>
                 </label>
+
                 <input
                   id="contact-phone"
                   name="phone"
@@ -211,6 +262,7 @@ const Contact = () => {
                   }
                   className={inputClass}
                 />
+
                 {phoneError && (
                   <p
                     id="contact-phone-error"
@@ -230,6 +282,7 @@ const Contact = () => {
               >
                 Product or enquiry <span className="text-[#D87500]">*</span>
               </label>
+
               <input
                 id="contact-product"
                 name="product"
@@ -250,6 +303,7 @@ const Contact = () => {
               >
                 Your message <span className="text-[#D87500]">*</span>
               </label>
+
               <textarea
                 id="contact-message"
                 name="message"
@@ -273,6 +327,7 @@ const Contact = () => {
           </form>
         </div>
       </section>
+
       <ContactFAQ />
       <FromFarmToDelivery />
     </main>
