@@ -39,7 +39,7 @@ const Navbar = () => {
 
   return (
     <>
-      <header className="sticky top-0 z-40 border-b border-black/5 bg-white/90 backdrop-blur-xl">
+      <header className="sticky top-0 z-40 border-b border-gray-100 bg-white shadow-xs">
         <Topbar />
 
         <motion.nav
@@ -50,14 +50,14 @@ const Navbar = () => {
             duration: 0.5,
             ease: [0.22, 1, 0.36, 1],
           }}
-          className="container mx-auto flex items-center justify-between gap-4 px-[4vw] py-4"
+          className="container mx-auto flex items-center justify-between gap-4 px-[4vw] py-1"
         >
-          <Link
-            to="/"
-            onClick={closeDrawer}
-            className="shrink-0 text-xl font-bold tracking-tight text-gray-950 sm:text-2xl"
-          >
-            Shree<span className="text-[#FF8B00]">Traders</span>
+          <Link to="/" onClick={closeDrawer} className="shrink-0">
+            <img
+              src="/shreeLogo.jpeg"
+              alt="Shree Overseas Trade"
+              className="h-16 w-auto object-contain sm:h-14"
+            />
           </Link>
 
           <div className="hidden items-center gap-6 md:flex lg:gap-8">
@@ -147,9 +147,13 @@ const Navbar = () => {
               className="absolute inset-y-0 left-0 flex w-[min(85vw,360px)] flex-col bg-white shadow-2xl"
             >
               <div className="flex items-center justify-between border-b border-gray-100 px-6 py-5">
-                <span className="text-lg font-bold text-gray-950">
-                  Shree<span className="text-[#FF8B00]">Traders</span>
-                </span>
+                <Link to="/" onClick={closeDrawer}>
+                  <img
+                    src="/shreeLogo.jpeg"
+                    alt="Shree Overseas Trade"
+                    className="h-16 w-auto object-contain"
+                  />
+                </Link>
 
                 <button
                   type="button"
